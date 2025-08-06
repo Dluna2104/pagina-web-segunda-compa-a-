@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería - Segunda Compañía de Bomberos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <div class="container">
+                <div class="emergency-number">
+                    <i class="fas fa-phone-alt"></i> Emergencias: 132
+                </div>
+                <div class="social-media">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <nav>
+            <div class="container">
+                <div class="logo">
+                    <img src="logo segunda.png" alt="Logo Segunda Compañía Bomberos Nueva Imperial">
+                    <div class="logo-text">
+                        <h1>Segunda Compañía</h1>
+                        <p>Bomberos de Nueva Imperial</p>
+                    </div>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="#" class="active">Galería</a></li>
+                    <li><a href="historia.html">Nuestra Historia</a></li>
+                    <li><a href="aportes.html">Haz tu Aporte</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+    <section class="page-header" style="background: linear-gradient(rgba(0, 99, 65, 0.8), rgba(0, 99, 65, 0.8)), url('fondo\ galeria.jpg') no-repeat center center/cover;">
+        <div class="container">
+            <h1>Galería Fotográfica</h1>
+            <p>Momentos capturados de nuestro servicio a la comunidad</p>
+        </div>
+    </section>
+
+
+        <section class="gallery-section">
+            <div class="container">
+                <div class="gallery-filter">
+                    <button class="filter-btn active" data-filter="all">Todas</button>
+                    <button class="filter-btn" data-filter="emergencias">Emergencias</button>
+                    <button class="filter-btn" data-filter="entrenamientos">Entrenamientos</button>
+                    <button class="filter-btn" data-filter="eventos">Eventos</button>
+                    <button class="filter-btn" data-filter="historia">Históricas</button>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-category="emergencias">
+                        <img src="imagenes galeria/IMG-20250731-WA0103.jpg" alt="Emergencia 1">
+                        <div class="gallery-overlay">
+                            <h3>Incendio forestal</h3>
+                            <p> verano del  2019</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="entrenamientos">
+                        <img src="imagenes galeria/IMG-20250731-WA0104.jpg" alt="Entrenamiento 1">
+                        <div class="gallery-overlay">
+                            <h3>Práctica de rescate</h3>
+                            <p>Febrero 2023</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="eventos">
+                        <img src="imagenes galeria/portada histo.jpg" alt="Evento 1">
+                        <div class="gallery-overlay">
+                            <h3>Aniversario cuerpo de bomberos</h3>
+                            <p>junio 2024</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="historia">
+                        <img src="imagenes galeria/IMG-20250729-WA0124.jpg" alt="Histórica 1">
+                        <div class="gallery-overlay">
+                            <h3> carro bomba nissan</h3>
+                            <p>1990</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="emergencias">
+                        <img src="imagenes galeria/IMG-20250731-WA0130.jpg" alt="Emergencia 2">
+                        <div class="gallery-overlay">
+                            <h3>Accidente vehicular</h3>
+                            <p>años  2000</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="entrenamientos">
+                        <img src="imagenes galeria/IMG-20250731-WA0113.jpg" alt="Entrenamiento 2">
+                        <div class="gallery-overlay">
+                            <h3>Curso de alza prima</h3>
+                            <p>Mayo 2023</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="eventos">
+                        <img src="imagenes galeria/IMG-20250731-WA0120.jpg" alt="Evento 2">
+                        <div class="gallery-overlay">
+                            <h3>Navidad </h3>
+                            <p>Junio 2023</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="historia">
+                        <img src="imagenes galeria/IMG-20250731-WA0126.jpg" alt="Histórica 2">
+                        <div class="gallery-overlay">
+                            <h3>Celebracion 100 años bombero insigne</h3>
+                            <p>2025</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Segunda Compañía</h3>
+                    <p>Bomberos de Nueva Imperial</p>
+                    <p>Serviendo a la comunidad desde 1950</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="#">Galería</a></li>
+                        <li><a href="historia.html">Nuestra Historia</a></li>
+                        <li><a href="aportes.html">Haz tu Aporte</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Calle Principal 123, Nueva Imperial</p>
+                    <p><i class="fas fa-phone-alt"></i> +56 45 2 123456</p>
+                    <p><i class="fas fa-envelope"></i> contacto@bomberosnuevaimperial.cl</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Síguenos</h3>
+                    <div class="social-media-footer">
+                        <a href="https://www.facebook.com/photo/?fbid=1483362711879751&set=a.670888601744815"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Segunda Compañía de Bomberos de Nueva Imperial. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Filtrado de galería
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // Quitar active de todos los botones
+                    filterBtns.forEach(btn => btn.classList.remove('active'));
+                    // Agregar active al botón clickeado
+                    this.classList.add('active');
+                    
+                    const filter = this.getAttribute('data-filter');
+                    
+                    galleryItems.forEach(item => {
+                        if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+            
+            // Lightbox para imágenes
+            const galleryImages = document.querySelectorAll('.gallery-item img');
+            const lightbox = document.createElement('div');
+            lightbox.id = 'lightbox';
+            document.body.appendChild(lightbox);
+            
+            galleryImages.forEach(image => {
+                image.addEventListener('click', function() {
+                    lightbox.classList.add('active');
+                    const img = document.createElement('img');
+                    img.src = this.src;
+                    img.alt = this.alt;
+                    
+                    while (lightbox.firstChild) {
+                        lightbox.removeChild(lightbox.firstChild);
+                    }
+                    
+                    lightbox.appendChild(img);
+                });
+            });
+            
+            lightbox.addEventListener('click', function(e) {
+                if (e.target !== e.currentTarget) return;
+                this.classList.remove('active');
+            });
+        });
+    </script>
+    <style>
+        /* Estilos adicionales para la galería */
+        .page-header {
+            background: linear-gradient(rgba(0, 99, 65, 0.8), rgba(0, 99, 65, 0.8)), url('hero-bg.jpg') no-repeat center center/cover;
+            padding: 100px 0;
+            text-align: center;
+            color: white;
+        }
+        
+        .page-header h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+        
+        .gallery-filter {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 40px;
+        }
+        
+        .filter-btn {
+            padding: 8px 20px;
+            background-color: transparent;
+            border: 2px solid var(--primary-color);
+            color: var(--primary-color);
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .filter-btn:hover, .filter-btn.active {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .gallery-item {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            height: 250px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+            color: white;
+            padding: 20px;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+        
+        .gallery-overlay h3 {
+            margin-bottom: 5px;
+            font-size: 18px;
+        }
+        
+        .gallery-overlay p {
+            font-size: 14px;
+            opacity: 0.8;
+        }
+        
+        #lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+        
+        #lightbox.active {
+            opacity: 1;
+            pointer-events: all;
+        }
+        
+        #lightbox img {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 8px;
+        }
+    </style>
+</body>
+</html>

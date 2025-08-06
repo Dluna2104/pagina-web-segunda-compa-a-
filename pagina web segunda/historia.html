@@ -1,0 +1,460 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Segunda Compañía de Bomberos - Nueva Imperial</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <div class="container">
+                <div class="emergency-number">
+                    <i class="fas fa-phone-alt"></i> Emergencias: 132
+                </div>
+                <div class="social-media">
+                    <a href="https://www.facebook.com/photo/?fbid=1483362711879751&set=a.670888601744815"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/segunda_imperial?utm_source=ig_web_button_share_sheet&igsh=aGM2MTFreDBxenh6"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <nav>
+            <div class="container">
+                <div class="logo">
+                    <img src="logo segunda.png" alt="Logo Segunda Compañía Bomberos Nueva Imperial">
+                    <div class="logo-text">
+                        <h1>Segunda Compañía</h1>
+                        <p>Bomberos de Nueva Imperial</p>
+                    </div>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" >Inicio</a></li>
+                    <li><a href="galeria.html">Galería</a></li>
+                    <li><a href="historia.html"class="active">Nuestra Historia</a></li>
+                    <li><a href="aportes.html">Haz tu Aporte</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestra Historia - Segunda Compañía de Bomberos</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        :root {
+            --primary: #006341;
+            --primary-dark:#004d33;
+            --secondary: #FFC107;
+            --light: #F5F5F5;
+            --dark: #212121;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        
+        /* Header se mantiene igual */
+        
+        .hero-history {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('hero-history.jpg') center/cover;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+        
+        .hero-history h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+        }
+        
+        .hero-history p {
+            font-size: 1.2rem;
+            max-width: 800px;
+        }
+        
+        .history-container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        
+        .history-intro {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .history-intro h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        .history-intro p {
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .decade-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .decade-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .decade-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        }
+        
+        .decade-header {
+            background: var(--primary);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .decade-year {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin: 0;
+        }
+        
+        .decade-title {
+            font-size: 1.5rem;
+            margin: 10px 0 0;
+        }
+        
+        .decade-image {
+            height: 250px;
+            overflow: hidden;
+        }
+        
+        .decade-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .decade-card:hover .decade-image img {
+            transform: scale(1.1);
+        }
+        
+        .decade-content {
+            padding: 20px;
+        }
+        
+        .decade-content p {
+            margin-bottom: 15px;
+        }
+        
+        .history-timeline {
+            position: relative;
+            max-width: 1000px;
+            margin: 80px auto;
+            padding: 0 20px;
+        }
+        
+        .timeline-bar {
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: var(--primary);
+            transform: translateX(-50%);
+            z-index: 1;
+        }
+        
+        .timeline-items {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .timeline-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 60px;
+        }
+        
+        .timeline-item:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+        
+        .timeline-content {
+            width: calc(50% - 60px);
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .timeline-year {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        
+        .timeline-title {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        .timeline-image {
+            width: calc(50% - 60px);
+            height: 300px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .timeline-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .current-status {
+            background: var(--light);
+            padding: 80px 20px;
+            text-align: center;
+        }
+        
+        .status-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .status-container h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 40px;
+        }
+        
+        .status-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .status-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .status-number {
+            font-size: 3rem;
+            font-weight: bold;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        .status-title {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+        
+        @media (max-width: 768px) {
+            .decade-cards {
+                grid-template-columns: 1fr;
+            }
+            
+            .timeline-item, .timeline-item:nth-child(even) {
+                flex-direction: column;
+            }
+            
+            .timeline-content, .timeline-image {
+                width: 100%;
+                margin-bottom: 20px;
+            }
+            
+            .timeline-bar {
+                left: 20px;
+            }
+            
+            .timeline-content {
+                margin-left: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header se mantiene igual -->
+    <header>
+        <!-- ... mismo header ... -->
+    </header>
+
+    <main>
+        <section class="hero" style="background-image: url('fondo.jpg');">
+        <div class="hero-content">
+            <h2>Sirviendo con Valentía a Nueva Imperial desde 1909</h2>
+            <p>24/7 al servicio de nuestra comunidad</p>
+            <a href="galeria.html" class="btn">Mas iamgenes </a>
+        </div>
+    </section>
+        
+        
+        <section class="history-container">
+            <div class="history-intro">
+                <h2>Una Tradición de Valentía</h2>
+                <p>Desde 1909, la Segunda Compañía de Bomberos ha sido pilar fundamental en la protección de Nueva Imperial. Lo que comenzó como un grupo de vecinos comprometidos hoy es una institución moderna que mantiene vivo el mismo espíritu de servicio.</p>
+            </div>
+            
+            <div class="decade-cards">
+                <div class="decade-card">
+                    <div class="decade-header">
+                        <p class="decade-year">1909</p>
+                        <h3 class="decade-title">Los Inicios</h3>
+                    </div>
+                    <div class="decade-image">
+                        <img src="fundacion.jpg" alt="Fundación">
+                    </div>
+                    <div class="decade-content">
+                        <p>Un grupo de 25 vecinos visionarios funda la Segunda Compañía de Bomberos de Nueva Imperial, respondiendo a la necesidad de contar con un cuerpo de bomberos organizado en la ciudad.</p>
+                    </div>
+                </div>
+                
+                <div class="decade-card">
+                    <div class="decade-header">
+                        <p class="decade-year">1952</p>
+                        <h3 class="decade-title">Primer Carro Bomba</h3>
+                    </div>
+                    <div class="decade-image">
+                        <img src="carro-bomba.jpg" alt="Primer carro bomba">
+                    </div>
+                    <div class="decade-content">
+                        <p>Adquisición del primer carro bomba, un Ford modelo 1938 adaptado para el servicio, que permitió mejorar significativamente la capacidad de respuesta ante emergencias.</p>
+                    </div>
+                </div>
+                
+                <div class="decade-card">
+                    <div class="decade-header">
+                        <p class="decade-year">1965</p>
+                        <h3 class="decade-title">Cuartel Propio</h3>
+                    </div>
+                    <div class="decade-image">
+                        <img src="cuartel.jpg" alt="Primer cuartel">
+                    </div>
+                    <div class="decade-content">
+                        <p>Se construye el primer cuartel propio en el centro de Nueva Imperial, gracias a donaciones de la comunidad y fondos municipales.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="history-timeline">
+                <div class="timeline-bar"></div>
+                <div class="timeline-items">
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <span class="timeline-year">1980</span>
+                            <h3 class="timeline-title">Modernización</h3>
+                            <p>Renovación completa del equipamiento y adquisición de dos nuevas unidades, marcando un hito en la modernización de la compañía.</p>
+                        </div>
+                        <div class="timeline-image">
+                            <img src="modernizacion.jpg" alt="Modernización">
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <span class="timeline-year">2009</span>
+                            <h3 class="timeline-title">Centenario</h3>
+                            <p>Celebración del 100° aniversario con reconocimientos a bomberos con más de 20 años de servicio y la publicación del primer libro sobre la historia de la compañía.</p>
+                        </div>
+                        <div class="timeline-image">
+                            <img src="centenario.jpg" alt="100 años">
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <span class="timeline-year">2020</span>
+                            <h3 class="timeline-title">Pandemia</h3>
+                            <p>La compañía juega un papel crucial durante la pandemia, apoyando en desinfecciones y traslados de pacientes, adaptando sus protocolos para proteger a sus voluntarios.</p>
+                        </div>
+                        <div class="timeline-image">
+                            <img src="pandemia.jpg" alt="Pandemia">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="current-status">
+            <div class="status-container">
+                <h2>Nuestra Compañía Hoy</h2>
+                <p>Con más de 70 años de historia, continuamos creciendo y sirviendo a la comunidad de Nueva Imperial</p>
+                
+                <div class="status-grid">
+                    <div class="status-card">
+                        <div class="status-number">45</div>
+                        <h3 class="status-title">Voluntarios Activos</h3>
+                        <p>Comprometidos con la seguridad de la comunidad</p>
+                    </div>
+                    
+                    <div class="status-card">
+                        <div class="status-number">5</div>
+                        <h3 class="status-title">Unidades Operativas</h3>
+                        <p>Equipamiento moderno para emergencias</p>
+                    </div>
+                    
+                    <div class="status-card">
+                        <div class="status-number">24/7</div>
+                        <h3 class="status-title">Disponibilidad</h3>
+                        <p>Listos para servir en cualquier momento</p>
+                    </div>
+                    
+                    <div class="status-card">
+                        <div class="status-number">70+</div>
+                        <h3 class="status-title">Años de Historia</h3>
+                        <p>Una tradición de servicio ininterrumpido</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Sección del comando se mantiene igual -->
+    </main>
+
+    <!-- Footer se mantiene igual -->
+    <footer>
+        <!-- ... mismo footer ... -->
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

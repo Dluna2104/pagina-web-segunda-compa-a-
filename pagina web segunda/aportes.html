@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haz tu Aporte - Segunda Compañía de Bomberos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <div class="container">
+                <div class="emergency-number">
+                    <i class="fas fa-phone-alt"></i> Emergencias: 132
+                </div>
+                <div class="social-media">
+                    <a href="https://www.facebook.com/photo/?fbid=1483362711879751&set=a.670888601744815"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <nav>
+            <div class="container">
+                <div class="logo">
+                    <img src="logo segunda.png" alt="Logo Segunda Compañía Bomberos Nueva Imperial">
+                    <div class="logo-text">
+                        <h1>Segunda Compañía</h1>
+                        <p>Bomberos de Nueva Imperial</p>
+                    </div>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="galeria.html">Galería</a></li>
+                    <li><a href="historia.html">Nuestra Historia</a></li>
+                    <li><a href="#" class="active">Haz tu Aporte</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Haz tu Aporte</h1>
+                <p>Tu contribución nos ayuda a seguir protegiendo la comunidad</p>
+            </div>
+        </section>
+
+        <section class="donation-section">
+            <div class="container">
+                <div class="donation-content">
+                    <div class="donation-info">
+                        <h2>¿Por qué donar a nuestra Compañía?</h2>
+                        <p>La Segunda Compañía de Bomberos de Nueva Imperial es una institución sin fines de lucro que depende en gran medida de la generosidad de la comunidad para mantener sus operaciones. Cada aporte, sin importar su tamaño, nos ayuda a:</p>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Mantener y renovar nuestro equipamiento</li>
+                            <li><i class="fas fa-check-circle"></i> Capacitar a nuestros voluntarios</li>
+                            <li><i class="fas fa-check-circle"></i> Adquirir nuevas unidades de emergencia</li>
+                            <li><i class="fas fa-check-circle"></i> Mejorar nuestras instalaciones</li>
+                            <li><i class="fas fa-check-circle"></i> Cubrir gastos operacionales</li>
+                        </ul>
+                        <p>Todas las donaciones son certificadas y pueden ser descontadas de impuestos según la legislación chilena.</p>
+                    </div>
+                    <div class="donation-form-container">
+                        <form id="donation-form" class="donation-form">
+                            <h3>Formulario de Donación</h3>
+                            <div class="form-group">
+                                <label for="name">Nombre Completo</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Correo Electrónico</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Teléfono</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            <div class="form-group">
+                                <label for="amount">Monto a Donar ($)</label>
+                                <input type="number" id="amount" name="amount" min="1000" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="frequency">Frecuencia</label>
+                                <select id="frequency" name="frequency">
+                                    <option value="one-time">Una vez</option>
+                                    <option value="monthly">Mensual</option>
+                                    <option value="quarterly">Trimestral</option>
+                                    <option value="annual">Anual</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Mensaje (Opcional)</label>
+                                <textarea id="message" name="message" rows="3"></textarea>
+                            </div>
+                            <button type="submit" class="btn">Realizar Donación</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="payment-methods">
+            <div class="container">
+                <h2>Métodos de Pago</h2>
+                <div class="methods-grid">
+                    <div class="method-card">
+                        <div class="method-icon">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <h3>Transferencia Bancaria</h3>
+                        <p>Banco: Banco de Chile</p>
+                        <p>Cuenta Corriente: 123456789</p>
+                        <p>RUT: 12.345.678-9</p>
+                        <p>Nombre: Segunda Compañía de Bomberos de Nueva Imperial</p>
+                    </div>
+                    <div class="method-card">
+                        <div class="method-icon">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <h3>Tarjeta de Crédito</h3>
+                        <p>Aceptamos todas las tarjetas principales a través de nuestro sistema seguro de pago en línea.</p>
+                        <div class="card-icons">
+                            <i class="fab fa-cc-visa"></i>
+                            <i class="fab fa-cc-mastercard"></i>
+                            <i class="fab fa-cc-amex"></i>
+                            <i class="fab fa-cc-diners-club"></i>
+                        </div>
+                    </div>
+                    <div class="method-card">
+                        <div class="method-icon">
+                            <i class="fas fa-money-bill-wave"></i>
+                        </div>
+                        <h3>Depósito Directo</h3>
+                        <p>Puedes realizar tu aporte directamente en nuestro cuartel:</p>
+                        <p>Calle Principal 123, Nueva Imperial</p>
+                        <p>Horario: Lunes a Viernes de 9:00 a 18:00 hrs</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials">
+            <div class="container">
+                <h2>Donantes que nos apoyan</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Siempre he admirado el trabajo de nuestros bomberos. Donar es mi manera de agradecer su sacrificio y compromiso con la comunidad."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="donor1.jpg" alt="Donante 1">
+                            <div>
+                                <h4>María Fernández</h4>
+                                <p>Empresaria local</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Como empresa, nos sentimos comprometidos con la seguridad de nuestra ciudad. Apoyar a los bomberos es invertir en el bienestar de todos."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="donor2.jpg" alt="Donante 2">
+                            <div>
+                                <h4>Roberto González</h4>
+                                <p>Dueño de supermercado</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Los bomberos salvaron mi casa de un incendio. Mi donación mensual es un pequeño gesto comparado con lo que ellos hacen por nosotros."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="donor3.jpg" alt="Donante 3">
+                            <div>
+                                <h4>Ana Muñoz</h4>
+                                <p>Vecina de Nueva Imperial</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Segunda Compañía</h3>
+                    <p>Bomberos de Nueva Imperial</p>
+                    <p>Serviendo a la comunidad desde 1950</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="galeria.html">Galería</a></li>
+                        <li><a href="historia.html">Nuestra Historia</a></li>
+                        <li><a href="#">Haz tu Aporte</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Calle Principal 123, Nueva Imperial</p>
+                    <p><i class="fas fa-phone-alt"></i> +56 45 2 123456</p>
+                    <p><i class="fas fa-envelope"></i> contacto@bomberosnuevaimperial.cl</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Síguenos</h3>
+                    <div class="social-media-footer">
+                        <a href="https://www.facebook.com/photo/?fbid=1483362711879751&set=a.670888601744815"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Segunda Compañía de Bomberos de Nueva Imperial. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <style>
+        /* Estilos adicionales para la página de aportes */
+        .page-header {
+            background: linear-gradient(rgba(0, 99, 65, 0.8), rgba(0, 99, 65, 0.8)), url('hero-bg.jpg') no-repeat center center/cover;
+            padding: 100px 0;
+            text-align: center;
+            color: white;
+        }
+        
+        .page-header h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+        
+        .donation-section {
+            padding: 80px 0;
+            background-color: var(--white);
+        }
+        
+        .donation-content {
+            display: flex;
+            gap: 40px;
+        }
+        
+        .donation-info {
+            flex: 1;
+        }
+        
+        .donation-info h2 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            font-size: 28px;
+        }
+        
+        .donation-info p {
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+        
+        .donation-info ul {
+            margin-bottom: 30px;
+        }
+        
+        .donation-info li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+        
+        .donation-info i {
+            color: var(--primary-color);
+            margin-top: 3px;
+        }
+        
+        .donation-form-container {
+            flex: 1;
+        }
+        
+        .donation-form {
+            background-color: var(--light-color);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .donation-form h3 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            text-align: center;
+            font-size: 24px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--dark-color);
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 16px;
+            transition: border-color 0.3s ease;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--primary-color);
+            outline: none;
+        }
+        
+        .donation-form .btn {
+            width: 100%;
+            padding: 15px;
+            font-size: 18px;
+        }
+        
+        .payment-methods {
+            padding: 80px 0;
+            background-color: var(--light-color);
+        }
+        
+        .payment-methods h2 {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 32px;
+            color: var(--primary-color);
+            position: relative;
+        }
+        
+        .payment-methods h2::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--primary-color);
+        }
+        
+        .methods-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .method-card {
+            background-color: var(--white);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .method-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .method-icon {
+            font-size: 40px;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+        
+        .method-card h3 {
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+        
+        .method-card p {
+            margin-bottom: 10px;
+            font-size: 14px;
+            color: var(--gray-color);
+        }
+        
+        .card-icons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+            font-size: 30px;
+            color: var(--gray-color);
+        }
+        
+        .testimonials {
+            padding: 80px 0;
+            background-color: var(--white);
+        }
+        
+        .testimonials h2 {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 32px;
+            color: var(--primary-color);
+            position: relative;
+        }
+        
+        .testimonials h2::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--primary-color);
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .testimonial-card {
+            background-color: var(--light-color);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .testimonial-content {
+            margin-bottom: 20px;
+            font-style: italic;
+            color: var(--dark-color);
+            position: relative;
+        }
+        
+        .testimonial-content::before {
+            content: '"';
+            position: absolute;
+            top: -15px;
+            left: -10px;
+            font-size: 60px;
+            color: rgba(0, 99, 65, 0.1);
+            font-family: Georgia, serif;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .testimonial-author img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        
+        .testimonial-author h4 {
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+        
+        .testimonial-author p {
+            font-size: 14px;
+            color: var(--gray-color);
+        }
+        
+        @media (max-width: 992px) {
+            .donation-content {
+                flex-direction: column;
+            }
+        }
+    </style>
+</body>
+</html>
